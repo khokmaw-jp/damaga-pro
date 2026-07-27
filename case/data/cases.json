@@ -281,6 +281,74 @@
       "meta_description": "愛知県安城市の個人宅でDAMAGA Proを計24㎡施工。庭の景観を損ねにくい窓対策として、夏の暑さや日焼け、冬の結露対策に活用した事例を紹介します。",
       "published": true,
       "updated": "2026-07-02"
+    },
+    {
+      "slug": "pet-salon-kokoro",
+      "category": "commercial",
+      "facility_name": "ペットショップ 心結",
+      "location": "堺市堺区綾之町1-1",
+      "installation_date": "非公開",
+      "installation_date_iso": "",
+      "interview_date": "2026年7月",
+      "area": "非公開",
+      "installation_locations": [
+        "1階 東向き 掃き出し窓2枚",
+        "1階 東向き 出入口",
+        "1階 南向き 大窓1枚",
+        "2階 南向き 小窓9枚",
+        "防犯用網入りガラス"
+      ],
+      "product": "DAMAGA Pro",
+      "scale": "ペットショップ",
+      "summary": "夏場に30℃前後になることが多かったペットショップの窓へDAMAGA Proを施工。施工後は室温が22.6〜27.5℃ほどで安定し、動物にとっても過ごしやすい環境づくりにつながったとの声をいただきました。",
+      "lead_quote": "ペットショップ内の動物にもいい環境を作れたと思います",
+      "challenge": "夏場は店内の温度が常時30℃前後になることが多く、店内で過ごす動物のためにも室内環境を整えることが課題でした。",
+      "installation": "1階は東向きの掃き出し窓2枚と出入口、南向きの大窓1枚、2階は南向きの小窓9枚へDAMAGA Proを施工しました。対象は防犯用網入りガラスです。施工日と施工面積は非公開です。",
+      "changes": "オーナーによると、施工前は夏場に30℃前後になることが多かった室温が、施工後は22.6〜27.5℃ほどで安定しているとのことです。掲載値はオーナーから伺った体感・記録であり、測定条件は確認できていません。効果は気象条件、窓面積、方角、空調運用などにより異なります。",
+      "customer_voice": "夏場は常時温度が30℃前後になることが多くありました。\n\nダマガシートを貼ってから室内の温度が22.6〜27.5くらいに安定してるので、ペットショップ内の動物にもいい環境を作れたと思います。\n\n来月の電気代がどこまで下がってるか楽しみです。",
+      "our_comment": "店内で長い時間を過ごす動物にとって、夏場の室内環境を整えることは大切です。大きな正面窓を含む店舗の窓へ施工し、温度が安定したという声をいただけたことが印象に残りました。",
+      "follow_up": "次回の電気料金を確認後、空調使用状況とあわせて施工後の変化を継続して伺う予定です。",
+      "facility_image": "/assets/images/cases/pet-salon-kokoro/storefront-exterior.jpg",
+      "facility_image_alt": "ペットショップ 心結の店舗外観とDAMAGA Pro施工窓",
+      "facility_image_caption": "ペットショップ 心結 店舗外観",
+      "facility_profile_text": "堺市堺区のペットショップ 心結にて、1階と2階の防犯用網入りガラスへDAMAGA Proを施工しました。店内で過ごす動物のための夏場の室内環境改善を目的とした事例で、HP掲載許可をいただいています。",
+      "main_image": "/assets/images/cases/pet-salon-kokoro/storefront-exterior.jpg",
+      "images": [
+        {
+          "src": "/assets/images/cases/pet-salon-kokoro/storefront-exterior.jpg",
+          "alt": "ペットショップ 心結の店舗外観と正面の施工窓",
+          "caption": "店舗外観と正面窓"
+        },
+        {
+          "src": "/assets/images/cases/pet-salon-kokoro/exterior-entrance-wide.jpg",
+          "alt": "ペットショップ 心結の入口と正面窓を含む店舗外観",
+          "caption": "入口と正面窓"
+        },
+        {
+          "src": "/assets/images/cases/pet-salon-kokoro/entrance.jpg",
+          "alt": "ペットショップ 心結の入口ドアに施工したDAMAGA Pro",
+          "caption": "入口ドアの施工窓"
+        },
+        {
+          "src": "/assets/images/cases/pet-salon-kokoro/storefront-window.jpg",
+          "alt": "ペットショップ 心結の大きな正面窓に施工したDAMAGA Pro",
+          "caption": "店舗正面の大きな窓"
+        },
+        {
+          "src": "/assets/images/cases/pet-salon-kokoro/storefront-window-close.jpg",
+          "alt": "ペットショップ 心結の正面窓を近くから見た施工後の様子",
+          "caption": "正面窓の施工後"
+        },
+        {
+          "src": "/assets/images/cases/pet-salon-kokoro/interior-window.jpg",
+          "alt": "ペットショップ 心結の室内から見たDAMAGA Pro施工窓",
+          "caption": "室内から見た施工窓"
+        }
+      ],
+      "title": "ペットショップ 心結の窓用遮熱フィルム施工事例｜DAMAGA Pro",
+      "meta_description": "堺市堺区のペットショップ 心結で、防犯用網入りガラスへDAMAGA Proを施工。夏場に30℃前後になることが多かった店内が22.6〜27.5℃ほどで安定したというオーナーの声を紹介します。",
+      "published": true,
+      "updated": "2026-07-27"
     }
   ]
 }

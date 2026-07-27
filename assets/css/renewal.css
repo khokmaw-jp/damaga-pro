@@ -115,6 +115,28 @@
 .home-renewal .hero-stats strong { color: #0a7150; }
 .home-renewal .hero-data-note { padding: 12px 0 18px; margin: 0 auto; color: rgba(255,255,255,.58); font-size: .62rem; }
 
+.home-renewal .corporate-guide { padding: 88px 0 0; background: #fff; }
+.home-renewal .corporate-guide-inner {
+  padding: 58px 64px;
+  border: 1px solid #e0e9e2;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #f2f6f1, #fff);
+  box-shadow: 0 18px 55px rgba(4,56,35,.08);
+}
+.home-renewal .corporate-guide h2 {
+  max-width: 850px;
+  margin: 8px 0 22px;
+  color: var(--green-950);
+  font-size: clamp(2rem, 4vw, 3.15rem);
+  line-height: 1.3;
+  letter-spacing: -.045em;
+}
+.home-renewal .corporate-guide-copy { max-width: 850px; color: var(--muted); }
+.home-renewal .corporate-guide-copy p { margin: 0; }
+.home-renewal .corporate-guide-copy p + p { margin-top: 10px; }
+.home-renewal .corporate-guide .button { margin-top: 28px; }
+.home-renewal .corporate-guide .button:focus-visible { outline: 3px solid var(--green-700); outline-offset: 4px; }
+
 .home-renewal .business-overview { padding-top: 118px; background: linear-gradient(#f2f6f1, #fff); }
 .home-renewal .outcome-panel,
 .home-renewal .roi-panel { border-radius: 24px; }
@@ -231,6 +253,11 @@
   .home-renewal .hero-install figcaption { padding: 8px; }
   .home-renewal .hero-number { right: -2px; width: 145px; padding: 13px; }
   .home-renewal .hero-data-note { width: calc(100% - 32px); padding-bottom: 16px; }
+  .home-renewal .corporate-guide { padding-top: 64px; }
+  .home-renewal .corporate-guide-inner { padding: 38px 24px; border-radius: 18px; }
+  .home-renewal .corporate-guide h2 { font-size: clamp(1.8rem, 8.4vw, 2.3rem); line-height: 1.34; }
+  .home-renewal .corporate-guide-copy { font-size: .9rem; }
+  .home-renewal .corporate-guide .button { width: 100%; padding-inline: 16px; }
   .home-renewal .business-overview { padding-top: 78px; }
   .home-renewal .challenge-image { min-height: 470px; border-radius: 18px 82px 18px 18px; }
   .home-renewal .challenge-image img { object-position: 71% center; }
