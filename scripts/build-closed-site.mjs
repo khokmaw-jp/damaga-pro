@@ -7,7 +7,8 @@ const assetDir = path.join(root, 'assets', 'closed-game');
 
 const assetDataUri = (name) => {
   const content = fs.readFileSync(path.join(assetDir, name)).toString('base64');
-  return `data:image/webp;base64,${content}`;
+  const mime = name.endsWith('.png') ? 'image/png' : 'image/webp';
+  return `data:${mime};base64,${content}`;
 };
 
 fs.rmSync(outputDir, { recursive: true, force: true });
@@ -15,7 +16,7 @@ fs.mkdirSync(outputDir, { recursive: true });
 
 const replacements = {
   '__BACKGROUND_DATA_URI__': assetDataUri('twilight-background.webp'),
-  '__SPRITES_DATA_URI__': assetDataUri('mojira-sprites.webp'),
+  '__RUNNER_DATA_URI__': assetDataUri('mojira-runner-v2-cropped.png'),
   '__OBSTACLES_DATA_URI__': assetDataUri('obstacles.webp'),
   '__TERRAIN_DATA_URI__': assetDataUri('terrain.webp'),
 };

@@ -65,7 +65,7 @@ const CLOSED_PAGE = `<!doctype html>
     (() => {
       const ASSET_URLS = {
         background: '__BACKGROUND_DATA_URI__',
-        sprites: '__SPRITES_DATA_URI__',
+        runner: '__RUNNER_DATA_URI__',
         obstacles: '__OBSTACLES_DATA_URI__',
         terrain: '__TERRAIN_DATA_URI__'
       };
@@ -82,7 +82,7 @@ const CLOSED_PAGE = `<!doctype html>
         elapsed: 0, lastTime: 0, spawnIn: 1.4, speed: 330, terrainX: 0,
         width: 0, height: 0, groundY: 0, obstacles: []
       };
-      const player = { x: 0, y: 0, width: 112, height: 112, velocityY: 0, grounded: true, frame: 6 };
+      const player = { x: 0, y: 0, width: 176, height: 97, velocityY: 0, grounded: true };
 
       function loadImage(name, src) {
         return new Promise((resolve, reject) => {
@@ -102,9 +102,9 @@ const CLOSED_PAGE = `<!doctype html>
         state.width = rect.width;
         state.height = rect.height;
         state.groundY = rect.height * (rect.width < 640 ? 0.72 : 0.76);
-        player.width = Math.max(82, Math.min(124, rect.width * 0.09));
-        player.height = player.width;
-        player.x = Math.max(34, rect.width * 0.14);
+        player.width = Math.max(158, Math.min(220, rect.width * 0.42));
+        player.height = player.width / 1.812;
+        player.x = Math.max(24, rect.width * (rect.width < 640 ? 0.08 : 0.12));
         if (player.grounded || state.mode !== 'running') player.y = state.groundY - player.height;
       }
 
@@ -118,7 +118,6 @@ const CLOSED_PAGE = `<!doctype html>
         player.velocityY = 0;
         player.grounded = true;
         player.y = state.groundY - player.height;
-        player.frame = 6;
         updateScore();
       }
 
@@ -157,10 +156,10 @@ const CLOSED_PAGE = `<!doctype html>
       }
 
       function collide(obstacle) {
-        const px = player.x + player.width * 0.25;
-        const py = player.y + player.height * 0.2;
-        const pw = player.width * 0.52;
-        const ph = player.height * 0.68;
+        const px = player.x + player.width * 0.53;
+        const py = player.y + player.height * 0.08;
+        const pw = player.width * 0.31;
+        const ph = player.height * 0.84;
         const ox = obstacle.x + obstacle.width * 0.22;
         const oy = state.groundY - obstacle.height + obstacle.height * 0.18;
         const ow = obstacle.width * 0.56;
@@ -170,7 +169,6 @@ const CLOSED_PAGE = `<!doctype html>
 
       function gameOver() {
         state.mode = 'over';
-        player.frame = 7;
         state.best = Math.max(state.best, Math.floor(state.score));
         localStorage.setItem('mojira-best', String(state.best));
         messageEl.textContent = '記録 ' + String(Math.floor(state.score)).padStart(5, '0') + '　BEST ' + String(state.best).padStart(5, '0');
@@ -194,8 +192,6 @@ const CLOSED_PAGE = `<!doctype html>
           player.velocityY = 0;
           player.grounded = true;
         }
-        player.frame = player.grounded ? Math.floor(state.elapsed * 10) % 4 : (player.velocityY < 0 ? 4 : 5);
-
         for (const obstacle of state.obstacles) obstacle.x -= state.speed * delta;
         state.obstacles = state.obstacles.filter((obstacle) => obstacle.x + obstacle.width > -30);
         if (state.obstacles.some(collide)) gameOver();
@@ -221,9 +217,11 @@ const CLOSED_PAGE = `<!doctype html>
       }
 
       function drawPlayer() {
-        const image = images.sprites;
-        const frameWidth = image.naturalWidth / 8;
-        ctx.drawImage(image, frameWidth * player.frame, 0, frameWidth, image.naturalHeight, player.x, player.y, player.width, player.height);
+        const image = images.runner;
+        const bob = state.mode === 'running' && player.grounded && !reducedMotion
+          ? Math.sin(state.elapsed * 18) * 2
+          : 0;
+        ctx.drawImage(image, player.x, player.y + bob, player.width, player.height);
       }
 
       function drawObstacle(obstacle) {
