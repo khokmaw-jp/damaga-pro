@@ -476,6 +476,7 @@ function copyForStaticHostOutput() {
     'site.webmanifest',
     '_headers',
     '_redirects',
+    '_worker.js',
     'assets',
     'image-library',
     'faq',
