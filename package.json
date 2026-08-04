@@ -3,7 +3,7 @@
   "scripts": {
     "lint": "node --check functions/api/contact.js && node --check functions/api/turnstile-config.js && node --check assets/js/main.js && node --check scripts/build-static-pages.mjs",
     "build": "node scripts/build-static-pages.mjs",
-    "pages:build": "CLOUDFLARE_PAGES=1 node scripts/build-static-pages.mjs"
+    "pages:build": "node scripts/build-closed-site.mjs"
   },
   "devDependencies": {}
 }
