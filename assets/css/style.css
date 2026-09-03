@@ -67,7 +67,7 @@ button { cursor: pointer; }
 .site-header.is-scrolled .desktop-nav .ai-nav-link { color: #087b55; }
 .faq-actions { display: grid; gap: 12px; margin-top: 22px; }
 .faq-actions .faq-more-button { width: min(100%, 280px); margin-top: 0; border-radius: 999px; }
-.button-ai { color: #fff; background: var(--green-700); box-shadow: 0 12px 24px rgba(8, 123, 85, .18); }
+.button-ai { color: var(--green-950); background: #fff; box-shadow: 0 12px 30px rgba(3, 42, 32, .12); }
 .button-ai:hover { color: #fff; background: var(--green-950); }
 .ai-link-note { margin: 6px 0 0; color: var(--muted); font-size: .74rem; font-weight: 700; }
 .header-actions { display: flex; align-items: center; gap: 12px; }
